@@ -1,0 +1,18 @@
+{
+ "title": "Otevřená data ZaHodinu: ceny webových služeb, měření webů firem a zkoušky WordPressu",
+ "upload_type": "dataset",
+ "version": "1.0.0",
+ "publication_date": "2026-12-07",
+ "language": "ces",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "creators": [{"name": "ZaHodinu"}],
+ "description": "<p>Souhrny cen z veřejných ceníků webových služeb v Česku a na Slovensku (30. 11. 2026, bez jmen firem, od pěti ceníků na službu), souhrny měření webů českých a slovenských firem z panelu podle OpenStreetMap (pošta domén na celém panelu, rychlost a přístupnost podle PageSpeed a měření před souhlasem s cookies na náhodném výběru 800 webů, 5. a 6. 12. 2026) a výsledky zkoušek WordPressu z dílny: 20 nejrozšířenějších doplňků zapnutých po jednom na PHP 8.2 až 8.5 a na WordPressu 7.2 RC5 a srovnání šesti řešení tlačítka pro odstoupení od smlouvy ve WooCommerce. Metodika a popis sloupců jsou v README.md a datapackage.json.</p><p>Open data by ZaHodinu (zahodinu.cz): web service prices from public Czech and Slovak price lists, website measurements of Czech and Slovak businesses, and WordPress plugin compatibility tests with PHP 8.2 to 8.5. Column names are in Czech; datapackage.json describes every column. Contains information from OpenStreetMap, available under the ODbL.</p><p>GitHub: https://github.com/ZaHodinu/otevrena-data</p>",
+ "keywords": ["ceny webů", "správa webu", "WordPress", "PHP", "WooCommerce", "PageSpeed", "přístupnost", "cookies", "SPF", "DMARC", "Česko", "Slovensko", "open data"],
+ "related_identifiers": [
+  {"identifier": "https://zahodinu.cz/", "relation": "isSupplementTo", "resource_type": "other"},
+  {"identifier": "https://zahodinu.cz/oprava-webu/konec-php-8-2/", "relation": "isDocumentedBy", "resource_type": "other"},
+  {"identifier": "https://zahodinu.cz/dilna/tlacitko-odstoupit-woocommerce/", "relation": "isDocumentedBy", "resource_type": "other"},
+  {"identifier": "https://github.com/ZaHodinu/otevrena-data", "relation": "isSupplementedBy", "resource_type": "dataset"}
+ ]
+}

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Při použití dat prosím uveďte zdroj takto. If you use this data, please cite it as below."
+type: dataset
+title: "Otevřená data ZaHodinu: ceny webových služeb, měření webů firem a zkoušky WordPressu"
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - name: ZaHodinu
+    website: "https://zahodinu.cz/"
+    email: info@zahodinu.cz
+license: CC-BY-4.0
+url: "https://zahodinu.cz/"
+repository: "https://github.com/ZaHodinu/otevrena-data"
+doi: 10.5281/zenodo.24934025
+keywords:
+  - ceny webů
+  - ceník
+  - správa webu
+  - WordPress
+  - PHP
+  - WooCommerce
+  - PageSpeed
+  - přístupnost
+  - cookies
+  - SPF
+  - DMARC
+  - Česko
+  - Slovensko
+  - open data

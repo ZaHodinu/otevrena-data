@@ -1,0 +1,7 @@
+reseni_a_verze,tlacitko_na_webu,tlacitko_hodnoceni,dva_kroky_a_potvrzeni,dva_kroky_hodnoceni,cestina,cestina_hodnoceni,datum,woocommerce,wordpress,zdroj
+"WooCommerce sám, funkce Order withdrawal (od 11.1)","ne, odkaz musíte přidat",ne,"ano, e-mail v téže sekundě",ano,tlačítko píše „Potvrdit výběr“ místo „Potvrdit odstoupení od smlouvy“,vyhrada,2026-12-04,11.3.1,7.1.5,"ZaHodinu (zahodinu.cz), CC BY 4.0"
+WPify Woo 5.6.1,jen v Můj účet a v e-mailu,vyhrada,ano,ano,ano,ano,2026-12-04,11.3.1,7.1.5,"ZaHodinu (zahodinu.cz), CC BY 4.0"
+EU Order Withdrawal Button 2.4.9,"v patičce obchodu, košíku a účtu, na úvodu ne",vyhrada,"dva kroky ano; e-mail v dílně nepřišel, možná vinou zkušebního prostředí",vyhrada,ne,ne,2026-12-04,11.3.1,7.1.5,"ZaHodinu (zahodinu.cz), CC BY 4.0"
+WebToffee EU Withdrawal Button 1.1.2,"ano, v patičce",ano,"ano, ale host nejdřív ověřuje e-mail",vyhrada,ano,ano,2026-12-04,11.3.1,7.1.5,"ZaHodinu (zahodinu.cz), CC BY 4.0"
+EU Withdrawal and Legal Guarantee Compliance 2.4.4,"ne, stránka je koncept",ne,ano,ano,ne,ne,2026-12-04,11.3.1,7.1.5,"ZaHodinu (zahodinu.cz), CC BY 4.0"
+"Withdrawal Button, Easy Return 1.0.6",ne bez registrace,ne,nevyzkoušeno,nezjisteno,překlad má,ano,2026-12-04,11.3.1,7.1.5,"ZaHodinu (zahodinu.cz), CC BY 4.0"

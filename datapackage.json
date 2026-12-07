@@ -1,0 +1,383 @@
+{
+ "name": "zahodinu-otevrena-data",
+ "title": "Otevřená data ZaHodinu",
+ "version": "1.0.0",
+ "created": "2026-12-07T00:00:00Z",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "veřejné ceníky českých a slovenských firem (bez jmen)"
+  },
+  {
+   "title": "OpenStreetMap (© přispěvatelé OpenStreetMap, ODbL)",
+   "path": "https://www.openstreetmap.org/copyright"
+  },
+  {
+   "title": "Common Crawl CC-MAIN-2026-47",
+   "path": "https://commoncrawl.org/"
+  },
+  {
+   "title": "WordPress.org Plugin Directory",
+   "path": "https://wordpress.org/plugins/"
+  }
+ ],
+ "homepage": "https://zahodinu.cz/",
+ "resources": [
+  {
+   "name": "ceny-z-ceniku",
+   "path": "ceny-z-ceniku.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "datum",
+      "type": "date",
+      "description": "den, kdy jsme ceníky přečetli (RRRR-MM-DD)"
+     },
+     {
+      "name": "zeme",
+      "type": "string",
+      "description": "cs = Česko, sk = Slovensko"
+     },
+     {
+      "name": "sluzba",
+      "type": "string",
+      "description": "kód služby, stálý napříč verzemi"
+     },
+     {
+      "name": "nazev",
+      "type": "string",
+      "description": "název služby"
+     },
+     {
+      "name": "jednotka",
+      "type": "string",
+      "description": "jednorázově, hodina nebo měsíc"
+     },
+     {
+      "name": "mena",
+      "type": "string",
+      "description": "CZK nebo EUR"
+     },
+     {
+      "name": "ceniku",
+      "type": "integer",
+      "description": "počet firem (ceníků), z nichž je souhrn spočítaný; každá firma jednou"
+     },
+     {
+      "name": "dolni_ctvrtina",
+      "type": "number",
+      "description": "první kvartil: čtvrtina firem chce tuto částku nebo méně"
+     },
+     {
+      "name": "median",
+      "type": "number",
+      "description": "medián: polovina firem je levnější, polovina dražší"
+     },
+     {
+      "name": "horni_ctvrtina",
+      "type": "number",
+      "description": "třetí kvartil: čtvrtina firem chce tuto částku nebo víc"
+     },
+     {
+      "name": "zdroj",
+      "type": "string",
+      "description": "uvedení zdroje a licence"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mereni-souhrny",
+   "path": "mereni-souhrny.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "tema",
+      "type": "string",
+      "description": "oblast měření"
+     },
+     {
+      "name": "ukazatel",
+      "type": "string",
+      "description": "co číslo vyjadřuje"
+     },
+     {
+      "name": "jednotka",
+      "type": "string",
+      "description": "procento, body 0 až 100 nebo počet"
+     },
+     {
+      "name": "cesko",
+      "type": "number",
+      "description": "hodnota za české weby"
+     },
+     {
+      "name": "slovensko",
+      "type": "number",
+      "description": "hodnota za slovenské weby"
+     },
+     {
+      "name": "bez_rozliseni_zeme",
+      "type": "number",
+      "description": "hodnota za celý vzorek, kde se země nerozlišuje"
+     },
+     {
+      "name": "vzorek",
+      "type": "string",
+      "description": "kolik webů nebo domén číslo zahrnuje a odkud"
+     },
+     {
+      "name": "datum",
+      "type": "date",
+      "description": "den měření (RRRR-MM-DD)"
+     },
+     {
+      "name": "zdroj",
+      "type": "string",
+      "description": "uvedení zdroje a licence, u měření z panelu i OpenStreetMap"
+     }
+    ]
+   }
+  },
+  {
+   "name": "mereni-rozlozeni-skore",
+   "path": "mereni-rozlozeni-skore.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "skore",
+      "type": "integer",
+      "description": "skóre Google PageSpeed Insights na telefonu, 0 až 100"
+     },
+     {
+      "name": "rychlost_cesko",
+      "type": "integer",
+      "description": "počet českých webů s tímto skóre výkonu"
+     },
+     {
+      "name": "rychlost_slovensko",
+      "type": "integer",
+      "description": "počet slovenských webů s tímto skóre výkonu"
+     },
+     {
+      "name": "pristupnost_cesko",
+      "type": "integer",
+      "description": "počet českých webů s tímto skóre přístupnosti"
+     },
+     {
+      "name": "pristupnost_slovensko",
+      "type": "integer",
+      "description": "počet slovenských webů s tímto skóre přístupnosti"
+     },
+     {
+      "name": "datum",
+      "type": "date",
+      "description": "den měření (RRRR-MM-DD)"
+     },
+     {
+      "name": "zdroj",
+      "type": "string",
+      "description": "uvedení zdroje a licence"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dilna-wordpress-doplnky-php",
+   "path": "dilna-wordpress-doplnky-php.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "zkouska",
+      "type": "string",
+      "description": "označení zkoušky z dílny (S06 přechod PHP, N13 WordPress 7.2)"
+     },
+     {
+      "name": "datum",
+      "type": "date",
+      "description": "den zkoušky (RRRR-MM-DD)"
+     },
+     {
+      "name": "wordpress",
+      "type": "string",
+      "description": "verze WordPressu"
+     },
+     {
+      "name": "php",
+      "type": "string",
+      "description": "přesná verze PHP"
+     },
+     {
+      "name": "doplnek",
+      "type": "string",
+      "description": "identifikátor doplňku na wordpress.org"
+     },
+     {
+      "name": "nazev",
+      "type": "string",
+      "description": "název doplňku"
+     },
+     {
+      "name": "verze_doplnku",
+      "type": "string",
+      "description": "zkoušená verze doplňku"
+     },
+     {
+      "name": "aktivnich_instalaci",
+      "type": "integer",
+      "description": "aktivní instalace podle wordpress.org v den zkoušky, dolní hranice pásma (10000000 znamená víc než 10 milionů)"
+     },
+     {
+      "name": "vysledek",
+      "type": "string",
+      "description": "v-poradku (zapnul se, bez varování a zastaralého kódu), hlasky (zapnul se, ale záznam chyb PHP obsahuje varování nebo zastaralý kód), pad (kritická chyba, kód 500 nebo stránka neodpověděla) nebo nejde-zapnout (WordPress ho odmítl zapnout); u N13 rozhoduje i hlášení WordPressu, které doplněk vyvolal, u S06 jen hlášení ze souborů doplňku"
+     },
+     {
+      "name": "zapnuti",
+      "type": "string",
+      "description": "ano, když WordPress doplněk zapnul"
+     },
+     {
+      "name": "pady",
+      "type": "integer",
+      "description": "počet různých fatálních chyb a chyb syntaxe PHP ze souborů doplňku"
+     },
+     {
+      "name": "varovani",
+      "type": "integer",
+      "description": "počet různých varování PHP ze souborů doplňku"
+     },
+     {
+      "name": "zastarale",
+      "type": "integer",
+      "description": "počet různých hlášení o zastaralém kódu (deprecated) ze souborů doplňku"
+     },
+     {
+      "name": "poznamky",
+      "type": "integer",
+      "description": "počet různých poznámek PHP (notice) ze souborů doplňku; na výsledek nemají vliv"
+     },
+     {
+      "name": "chyba_500_na_strance",
+      "type": "string",
+      "description": "ano, když některá ze zkoušených stránek vrátila kód 500 nebo vyšší, neodpověděla do časového limitu nebo ukázala hlášku o kritické chybě"
+     },
+     {
+      "name": "prvni_hlaska",
+      "type": "string",
+      "description": "nejzávažnější hlášení ze záznamu s druhem na začátku (varovani, zastarale…), nebo důvod, proč doplněk nejde zapnout"
+     },
+     {
+      "name": "zdroj",
+      "type": "string",
+      "description": "uvedení zdroje a licence"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dilna-tlacitko-odstoupit-woocommerce",
+   "path": "dilna-tlacitko-odstoupit-woocommerce.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "dialect": {
+    "delimiter": ",",
+    "header": true
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "reseni_a_verze",
+      "type": "string",
+      "description": "vestavěná funkce WooCommerce nebo doplněk s verzí"
+     },
+     {
+      "name": "tlacitko_na_webu",
+      "type": "string",
+      "description": "zda se tlačítko pro odstoupení na webu objeví samo a kde"
+     },
+     {
+      "name": "tlacitko_hodnoceni",
+      "type": "string",
+      "description": "ano, vyhrada, ne, nebo nezjisteno (nešlo vyzkoušet)"
+     },
+     {
+      "name": "dva_kroky_a_potvrzeni",
+      "type": "string",
+      "description": "prohlášení, druhé potvrzovací tlačítko a potvrzení e-mailem"
+     },
+     {
+      "name": "dva_kroky_hodnoceni",
+      "type": "string",
+      "description": "ano, vyhrada, ne, nebo nezjisteno (nešlo vyzkoušet)"
+     },
+     {
+      "name": "cestina",
+      "type": "string",
+      "description": "kvalita českých textů"
+     },
+     {
+      "name": "cestina_hodnoceni",
+      "type": "string",
+      "description": "ano, vyhrada, ne, nebo nezjisteno (nešlo vyzkoušet)"
+     },
+     {
+      "name": "datum",
+      "type": "date",
+      "description": "den zkoušky (RRRR-MM-DD)"
+     },
+     {
+      "name": "woocommerce",
+      "type": "string",
+      "description": "verze WooCommerce"
+     },
+     {
+      "name": "wordpress",
+      "type": "string",
+      "description": "verze WordPressu"
+     },
+     {
+      "name": "zdroj",
+      "type": "string",
+      "description": "uvedení zdroje a licence"
+     }
+    ]
+   }
+  }
+ ]
+}
